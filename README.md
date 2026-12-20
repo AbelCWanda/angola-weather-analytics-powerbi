@@ -11,7 +11,9 @@ It provides current weather conditions, daily forecasts, air quality indicators,
 
 ## 📊 Dashboard Preview
 
-images/dashboard-preview.png
+<p align="center">
+    <img src="images/dashboard_angola_weather.png" alt="Dashboard Angol Weather" width="900">
+</p>
 
 ## ✨ Key Features
 
