@@ -65,7 +65,22 @@ angola-weather-analytics-powerbi/
 ├── dashboard/
 │   └── Angola_Weather_Dashboard.pbix
 │
+├── icons/
+│   ├── daytime.png
+│   ├── humidity.png
+│   ├── location (2).png
+│   ├── rain.png
+│   ├── sunrise.png
+│   ├── sunrise (1).png
+│   ├── thermometer (1).png
+│   ├── uv-index.png
+│   ├── visibility.png 
+│   ├── windy.png 
+│   ├── witness.png 
+│   └── sunset
+│
 ├── images/
+│   ├── background_angola_weather.png
 │   ├── dashboard_angola_weather.png
 │   ├── data_model_1.png
 │   ├── data_model_2.png
