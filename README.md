@@ -61,7 +61,6 @@ The data model is organized into the following tables:
 ```text
 angola-weather-analytics-powerbi/
 │
-├── README.md
 │
 ├── dashboard/
 │   └── Angola_Weather_Dashboard.pbix
@@ -72,8 +71,8 @@ angola-weather-analytics-powerbi/
 │   ├── data_model_2.png
 │   ├── data_model_3.png
 │   └── metrics_Angola_weather_api.png
-│
-└── .gitignore
+├── License
+└── README.md
 ```
 
 ## 🚀 How It Was Built
